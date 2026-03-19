@@ -1,0 +1,38 @@
+[
+  {
+    "reference_sentence": "We should leave soon if we want good seats.",
+    "canonical_chunks": [
+      "The movie starts",
+      "in about",
+      "ten",
+      "more",
+      "minutes."
+    ],
+    "grammar_pattern": "simple future time statement",
+    "topic": "plans"
+  },
+  {
+    "reference_sentence": "My roommate is still unsure about the apartment policy.",
+    "canonical_chunks": [
+      "She asked",
+      "whether we",
+      "could have",
+      "guests over",
+      "this weekend."
+    ],
+    "grammar_pattern": "noun clause with whether",
+    "topic": "apartment rules"
+  },
+  {
+    "reference_sentence": "Your neighbors seem pretty considerate.",
+    "canonical_chunks": [
+      "The neighbors",
+      "who live upstairs",
+      "usually keep",
+      "their music",
+      "very low."
+    ],
+    "grammar_pattern": "relative clause with who",
+    "topic": "neighbors"
+  }
+]
